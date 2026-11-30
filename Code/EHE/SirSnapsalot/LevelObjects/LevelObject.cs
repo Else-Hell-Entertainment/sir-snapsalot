@@ -38,7 +38,7 @@ namespace EHE.SirSnapsalot.LevelObjects
         {
             if (_collisionShape == null)
             {
-                this.LogInfo($"No collision shape defined, ignoring.");
+                this.LogWarning($"No collision shape defined! Did you forget to set exports?");
             }
             else
             {
