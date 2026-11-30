@@ -16,8 +16,9 @@
 [ext_resource type="Resource" uid="uid://ee7nh4o86l3y" path="res://Data/Resources/LevelComponents/LauncherComponent.tres" id="14_sssoi"]
 [ext_resource type="Resource" uid="uid://do8j3fhnw2832" path="res://Data/Resources/LevelComponents/SpikesComponent.tres" id="15_xv04x"]
 
-[node name="LevelEditor" type="Node3D" unique_id=449126731 node_paths=PackedStringArray("_saveAsButton", "_levelNameEntry", "_loadButton", "_levelNameLoadEntry")]
+[node name="LevelEditor" type="Node3D" unique_id=449126731 node_paths=PackedStringArray("_allowUnsafeFileNamesCheckBox", "_saveAsButton", "_levelNameEntry", "_loadButton", "_levelNameLoadEntry")]
 script = ExtResource("1_o0cfc")
+_allowUnsafeFileNamesCheckBox = NodePath("DesignerUI/AllowUnsafeFilenamesCheckBox")
 _saveAsButton = NodePath("DesignerUI/SaveUI/SaveAsButton")
 _levelNameEntry = NodePath("DesignerUI/SaveUI/LevelNameEntry")
 _loadButton = NodePath("DesignerUI/LoadUI/LoadButton")
@@ -131,11 +132,13 @@ offset_bottom = 49.0
 
 [node name="SaveAsButton" type="Button" parent="DesignerUI/SaveUI" unique_id=1981617288]
 layout_mode = 2
+tooltip_text = "Saves the current view to a file. THIS WILL OVERWRITE EXISTING FILES!"
 text = "Save As"
 
 [node name="LevelNameEntry" type="LineEdit" parent="DesignerUI/SaveUI" unique_id=1575038669]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
+tooltip_text = "The name of the scene file to save. The  directory for level files is \"res://Scenes/Levels\"."
 placeholder_text = "LevelName"
 
 [node name="FileExtensionLabel" type="Label" parent="DesignerUI/SaveUI" unique_id=737522525]
@@ -156,11 +159,21 @@ text = "Load     "
 [node name="LevelNameEntry" type="LineEdit" parent="DesignerUI/LoadUI" unique_id=1585876267]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
+tooltip_text = "The name of the scene file to load. The  directory for level files is \"res://Scenes/Levels\"."
 placeholder_text = "LevelName"
 
 [node name="FileExtensionLabel" type="Label" parent="DesignerUI/LoadUI" unique_id=530324648]
 layout_mode = 2
 text = ".tscn"
+
+[node name="AllowUnsafeFilenamesCheckBox" type="CheckBox" parent="DesignerUI" unique_id=1669958410]
+layout_mode = 0
+offset_left = 1659.0
+offset_top = 81.0
+offset_right = 1866.0
+offset_bottom = 112.0
+tooltip_text = "Allows illegal symbols (\".\", \"/\", \" \") in filenames. Enable this if you want to save/load a file from somewhere else than the default directory."
+text = "Allow unsafe filenames"
 
 [editable path="DesignerUI/ComponentList/FloorSelector"]
 [editable path="DesignerUI/ComponentList/WallSelector"]

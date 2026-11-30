@@ -23,6 +23,9 @@ namespace EHE.SirSnapsalot.LevelEditor
         private HashSet<ComponentSelector> _componentSelectors = new HashSet<ComponentSelector>();
         private Level _level = null;
 
+        [Export]
+        private CheckBox _allowUnsafeFileNamesCheckBox;
+
         [ExportGroup("Save UI")]
         [Export]
         private Button _saveAsButton;
@@ -206,7 +209,9 @@ namespace EHE.SirSnapsalot.LevelEditor
         {
             // TODO: Refactor this to use regex.
             // TODO: Probably also make a separate saver/loader class to handle saving/loading level scenes.
-            return levelName.Trim().Replace(" ", "_").Replace(".", "_").Replace("/", "_");
+            return _allowUnsafeFileNamesCheckBox.IsPressed()
+                ? levelName
+                : levelName.Trim().Replace(" ", "_").Replace(".", "_").Replace("/", "_");
         }
 
         /// <summary>
