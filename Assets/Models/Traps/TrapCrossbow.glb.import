@@ -13,9 +13,9 @@ dest_files=["res://.godot/imported/TrapCrossbow.glb-e2d2b24147518b8a752157ce609f
 
 [params]
 
-nodes/root_type=""
-nodes/root_name=""
-nodes/root_script=null
+nodes/root_type="StaticBody3D"
+nodes/root_name="Crossbow"
+nodes/root_script=Resource("uid://ccee10sgkd3eh", "res://Code/EHE/SirSnapsalot/LevelObjects/Traps/Crossbow.cs")
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true

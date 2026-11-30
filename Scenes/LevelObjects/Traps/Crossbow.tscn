@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://fgnrdnq3nd1k"]
+
+[ext_resource type="PackedScene" uid="uid://b15o8oro0gcip" path="res://Assets/Models/Traps/TrapCrossbow.glb" id="1_k5ipp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t0asc"]
+size = Vector3(1.013042, 1, 1.1328125)
+
+[node name="Crossbow" unique_id=77943082 node_paths=PackedStringArray("_collisionShape") instance=ExtResource("1_k5ipp")]
+_collisionShape = NodePath("CollisionShape3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="0" unique_id=283597877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04902099, 0.5, 0)
+shape = SubResource("BoxShape3D_t0asc")
+disabled = true
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Crossbow" parent="." index="1" unique_id=624343109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0010900497)
