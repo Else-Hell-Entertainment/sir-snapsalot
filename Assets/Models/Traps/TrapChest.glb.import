@@ -13,9 +13,9 @@ dest_files=["res://.godot/imported/TrapChest.glb-31c6c6997444754e21854035208665a
 
 [params]
 
-nodes/root_type=""
-nodes/root_name=""
-nodes/root_script=null
+nodes/root_type="StaticBody3D"
+nodes/root_name="Chest"
+nodes/root_script=Resource("uid://nw8ljfih28eb", "res://Code/EHE/SirSnapsalot/LevelObjects/Traps/Chest.cs")
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true

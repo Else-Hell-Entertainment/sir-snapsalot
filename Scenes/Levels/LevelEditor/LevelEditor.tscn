@@ -10,6 +10,7 @@
 [ext_resource type="Resource" uid="uid://p5ls6ob2wkxl" path="res://Data/Resources/LevelComponents/ProtoPillar1.tres" id="8_q1c84"]
 [ext_resource type="Resource" uid="uid://bgb53innjwke5" path="res://Data/Resources/LevelComponents/EntranceComponent.tres" id="9_fyasm"]
 [ext_resource type="Resource" uid="uid://2csiw85l3mil" path="res://Data/Resources/LevelComponents/ExitComponent.tres" id="10_5608h"]
+[ext_resource type="Resource" uid="uid://5hx0jibgy21s" path="res://Data/Resources/LevelComponents/ChestComponent.tres" id="11_5608h"]
 
 [node name="LevelEditor" type="Node3D" unique_id=449126731 node_paths=PackedStringArray("_saveAsButton", "_levelNameEntry", "_loadButton", "_levelNameLoadEntry")]
 script = ExtResource("1_o0cfc")
@@ -82,6 +83,13 @@ CellComponent = ExtResource("2_t6r0v")
 [node name="Button" parent="DesignerUI/ComponentList/PressurePlateSelector" index="1" unique_id=1241635957]
 text = "Pressure Plate"
 
+[node name="ChestSelector" parent="DesignerUI/ComponentList" unique_id=1279535772 instance=ExtResource("4_ie4qy")]
+layout_mode = 2
+CellComponent = ExtResource("11_5608h")
+
+[node name="Button" parent="DesignerUI/ComponentList/ChestSelector" index="1" unique_id=1241635957]
+text = "Chest"
+
 [node name="SaveUI" type="HBoxContainer" parent="DesignerUI" unique_id=800166111]
 layout_mode = 0
 offset_left = 1588.0
@@ -129,3 +137,4 @@ text = ".tscn"
 [editable path="DesignerUI/ComponentList/ExitSelector"]
 [editable path="DesignerUI/ComponentList/PusherSelector"]
 [editable path="DesignerUI/ComponentList/PressurePlateSelector"]
+[editable path="DesignerUI/ComponentList/ChestSelector"]
