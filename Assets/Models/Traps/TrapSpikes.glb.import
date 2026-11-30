@@ -4,18 +4,18 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b8dtunxh7qbyu"
-path="res://.godot/imported/TrapSpear.glb-3565eaa09229bc4b16fe1c10a5462eff.scn"
+path="res://.godot/imported/TrapSpikes.glb-7956674a107359a35b7a3d8f2b562580.scn"
 
 [deps]
 
-source_file="res://Assets/Models/Traps/TrapSpear.glb"
-dest_files=["res://.godot/imported/TrapSpear.glb-3565eaa09229bc4b16fe1c10a5462eff.scn"]
+source_file="res://Assets/Models/Traps/TrapSpikes.glb"
+dest_files=["res://.godot/imported/TrapSpikes.glb-7956674a107359a35b7a3d8f2b562580.scn"]
 
 [params]
 
-nodes/root_type=""
-nodes/root_name=""
-nodes/root_script=null
+nodes/root_type="StaticBody3D"
+nodes/root_name="Spikes"
+nodes/root_script=Resource("uid://ddcljuq5j1xp", "res://Code/EHE/SirSnapsalot/LevelObjects/Traps/Spikes.cs")
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
