@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TrapComponent" format=3 uid="uid://l11qd8qx3g56"]
+
+[ext_resource type="Script" uid="uid://cl0ys8lhida1m" path="res://Code/EHE/SirSnapsalot/LevelSystem/ResourceDefinitions/TrapComponent.cs" id="1_1cusn"]
+[ext_resource type="PackedScene" uid="uid://trf52urikb6o" path="res://Scenes/LevelObjects/Traps/HarpoonGun.tscn" id="1_8kqj1"]
+
+[resource]
+script = ExtResource("1_1cusn")
+Name = "HarpoonGun"
+_scene = ExtResource("1_8kqj1")
+BlocksMovement = true
+metadata/_custom_type_script = "uid://cl0ys8lhida1m"
