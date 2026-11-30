@@ -13,9 +13,9 @@ dest_files=["res://.godot/imported/TrapLauncher.glb-909e8f0214115df083444f3ae40f
 
 [params]
 
-nodes/root_type=""
-nodes/root_name=""
-nodes/root_script=null
+nodes/root_type="StaticBody3D"
+nodes/root_name="Launcher"
+nodes/root_script=Resource("uid://bve3ohb4pg46k", "res://Code/EHE/SirSnapsalot/LevelObjects/Traps/Launcher.cs")
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true

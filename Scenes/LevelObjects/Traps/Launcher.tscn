@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d1rwuyo5n584w"]
+
+[ext_resource type="PackedScene" uid="uid://g2kv3yy6cikt" path="res://Assets/Models/Traps/TrapLauncher.glb" id="1_par78"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t0asc"]
+size = Vector3(1.61, 0.1, 1.61)
+
+[node name="Launcher" unique_id=21428629 node_paths=PackedStringArray("_collisionShape") instance=ExtResource("1_par78")]
+_collisionShape = NodePath("CollisionShape3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="0" unique_id=1747737569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+shape = SubResource("BoxShape3D_t0asc")
+disabled = true
+debug_color = Color(0, 0.6, 0.69803923, 1)

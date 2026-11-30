@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TrapComponent" format=3 uid="uid://ee7nh4o86l3y"]
+
+[ext_resource type="PackedScene" uid="uid://d1rwuyo5n584w" path="res://Scenes/LevelObjects/Traps/Launcher.tscn" id="1_r5r1l"]
+[ext_resource type="Script" uid="uid://cl0ys8lhida1m" path="res://Code/EHE/SirSnapsalot/LevelSystem/ResourceDefinitions/TrapComponent.cs" id="1_tnrpe"]
+
+[resource]
+script = ExtResource("1_tnrpe")
+Name = "LauncherComponent"
+_scene = ExtResource("1_r5r1l")
+metadata/_custom_type_script = "uid://cl0ys8lhida1m"

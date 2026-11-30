@@ -13,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://5hx0jibgy21s" path="res://Data/Resources/LevelComponents/ChestComponent.tres" id="11_5608h"]
 [ext_resource type="Resource" uid="uid://bppan8vicivpy" path="res://Data/Resources/LevelComponents/CrossbowComponent.tres" id="12_1adik"]
 [ext_resource type="Resource" uid="uid://l11qd8qx3g56" path="res://Data/Resources/LevelComponents/HarpoonGunComponent.tres" id="13_mol83"]
+[ext_resource type="Resource" uid="uid://ee7nh4o86l3y" path="res://Data/Resources/LevelComponents/LauncherComponent.tres" id="14_sssoi"]
 
 [node name="LevelEditor" type="Node3D" unique_id=449126731 node_paths=PackedStringArray("_saveAsButton", "_levelNameEntry", "_loadButton", "_levelNameLoadEntry")]
 script = ExtResource("1_o0cfc")
@@ -106,6 +107,13 @@ CellComponent = ExtResource("13_mol83")
 [node name="Button" parent="DesignerUI/ComponentList/HarpoonGunSelector" index="1" unique_id=1241635957]
 text = "Harpoon Gun"
 
+[node name="LauncherSelector" parent="DesignerUI/ComponentList" unique_id=715005536 instance=ExtResource("4_ie4qy")]
+layout_mode = 2
+CellComponent = ExtResource("14_sssoi")
+
+[node name="Button" parent="DesignerUI/ComponentList/LauncherSelector" index="1" unique_id=1241635957]
+text = "Launcher"
+
 [node name="SaveUI" type="HBoxContainer" parent="DesignerUI" unique_id=800166111]
 layout_mode = 0
 offset_left = 1588.0
@@ -156,3 +164,4 @@ text = ".tscn"
 [editable path="DesignerUI/ComponentList/ChestSelector"]
 [editable path="DesignerUI/ComponentList/CrossbowSelector"]
 [editable path="DesignerUI/ComponentList/HarpoonGunSelector"]
+[editable path="DesignerUI/ComponentList/LauncherSelector"]
