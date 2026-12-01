@@ -1,0 +1,1045 @@
+[gd_scene format=3 uid="uid://erdcwhryt0mr"]
+
+[ext_resource type="Script" uid="uid://dog681eywdien" path="res://Code/EHE/SirSnapsalot/LevelSystem/Level.cs" id="1_ykmcl"]
+[ext_resource type="PackedScene" uid="uid://b7r6fabvjinfm" path="res://Scenes/Character/Character.tscn" id="2_fp0i7"]
+[ext_resource type="Script" uid="uid://b8c7kvq2dm8cl" path="res://Code/EHE/SirSnapsalot/LevelSystem/LevelGrid.cs" id="4_xahfh"]
+[ext_resource type="Script" uid="uid://bxw431artvvt1" path="res://Code/EHE/SirSnapsalot/LevelSystem/GridCell.cs" id="5_17roy"]
+[ext_resource type="Script" uid="uid://c6o2fghlfy0h7" path="res://Code/EHE/SirSnapsalot/LevelSystem/ResourceDefinitions/CellComponentData.cs" id="6_hw3w4"]
+[ext_resource type="Resource" uid="uid://gnakrgkapgmb" path="res://Data/Resources/LevelComponents/ProtoFloor1.tres" id="7_7yy3m"]
+[ext_resource type="Resource" uid="uid://c307ubdm2nbbn" path="res://Data/Resources/LevelComponents/PressurePlateComponent.tres" id="8_0tdy5"]
+[ext_resource type="PackedScene" uid="uid://ccanv6xiypoyy" path="res://Assets/Models/Level/LevelFloor1.glb" id="9_x3kue"]
+[ext_resource type="PackedScene" uid="uid://ur4hydbu5wsl" path="res://Scenes/LevelObjects/TrapActivators/PressurePlate.tscn" id="10_unm46"]
+[ext_resource type="Resource" uid="uid://c5uqw6ksrdept" path="res://Data/Resources/LevelComponents/ProtoWall1.tres" id="12_opq0j"]
+[ext_resource type="PackedScene" uid="uid://dp6xspnm3bg43" path="res://Assets/Models/Level/LevelWallL1.glb" id="13_be0i1"]
+[ext_resource type="Resource" uid="uid://5hx0jibgy21s" path="res://Data/Resources/LevelComponents/ChestComponent.tres" id="14_wivla"]
+[ext_resource type="PackedScene" uid="uid://dfao0o027aqfr" path="res://Scenes/LevelObjects/Traps/Chest.tscn" id="15_3qkng"]
+[ext_resource type="Resource" uid="uid://bppan8vicivpy" path="res://Data/Resources/LevelComponents/CrossbowComponent.tres" id="17_7ry12"]
+[ext_resource type="PackedScene" uid="uid://fgnrdnq3nd1k" path="res://Scenes/LevelObjects/Traps/Crossbow.tscn" id="18_n71ju"]
+[ext_resource type="Resource" uid="uid://ee7nh4o86l3y" path="res://Data/Resources/LevelComponents/LauncherComponent.tres" id="20_yixrm"]
+[ext_resource type="PackedScene" uid="uid://d1rwuyo5n584w" path="res://Scenes/LevelObjects/Traps/Launcher.tscn" id="21_8d78j"]
+[ext_resource type="Resource" uid="uid://bgb53innjwke5" path="res://Data/Resources/LevelComponents/EntranceComponent.tres" id="23_eqskf"]
+[ext_resource type="PackedScene" uid="uid://sosymkax1t4o" path="res://Scenes/LevelObjects/Entrance.tscn" id="24_xelai"]
+[ext_resource type="Resource" uid="uid://l11qd8qx3g56" path="res://Data/Resources/LevelComponents/HarpoonGunComponent.tres" id="26_jmpaw"]
+[ext_resource type="PackedScene" uid="uid://trf52urikb6o" path="res://Scenes/LevelObjects/Traps/HarpoonGun.tscn" id="27_r6t11"]
+[ext_resource type="Resource" uid="uid://2csiw85l3mil" path="res://Data/Resources/LevelComponents/ExitComponent.tres" id="29_2k41e"]
+[ext_resource type="Resource" uid="uid://do8j3fhnw2832" path="res://Data/Resources/LevelComponents/SpikesComponent.tres" id="30_7jiqi"]
+[ext_resource type="PackedScene" uid="uid://bxasd5tcf40l7" path="res://Scenes/LevelObjects/Exit.tscn" id="31_3c78q"]
+[ext_resource type="PackedScene" uid="uid://80gpd74867on" path="res://Scenes/LevelObjects/Traps/Spikes.tscn" id="33_46p0s"]
+
+[sub_resource type="Environment" id="Environment_xp82p"]
+
+[sub_resource type="Resource" id="Resource_kl5cf"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_o7xl8"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("8_0tdy5")
+
+[sub_resource type="Resource" id="Resource_ucp2q"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_ypbx6"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_c4xcx"]
+script = ExtResource("6_hw3w4")
+Position = 2
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_ptvu2"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_umm8d"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_kvklf"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("14_wivla")
+
+[sub_resource type="Resource" id="Resource_d8o6x"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_um1qj"]
+script = ExtResource("6_hw3w4")
+Position = 2
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_8owwl"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("14_wivla")
+
+[sub_resource type="Resource" id="Resource_yhfwn"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_lks6s"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_xsojg"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_1j8va"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_xk3jq"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("17_7ry12")
+
+[sub_resource type="Resource" id="Resource_sst8t"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_5mmxg"]
+script = ExtResource("6_hw3w4")
+Position = 2
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_2ct4u"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_5sneq"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_1elty"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_lisms"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_wf2tk"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_o26ey"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("20_yixrm")
+
+[sub_resource type="Resource" id="Resource_plkij"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_x2xri"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("20_yixrm")
+
+[sub_resource type="Resource" id="Resource_dfcpu"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_v10tx"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_yriq8"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_u8tv5"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_8mhfv"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_ubk14"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_1avlp"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_08if5"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_kjduh"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("23_eqskf")
+
+[sub_resource type="Resource" id="Resource_2f4m4"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("8_0tdy5")
+
+[sub_resource type="Resource" id="Resource_oxsuv"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_5sh7h"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_7wctr"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_8g6c0"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_p4vkk"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_mx6kj"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_hlapi"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_i45o8"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_7hktq"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_wfnsu"]
+script = ExtResource("6_hw3w4")
+Position = 5
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_ccp5u"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_dc43s"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_ijewm"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_81p5l"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_m6v3a"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_56y0s"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_0y54n"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_s80ry"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_368od"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("8_0tdy5")
+
+[sub_resource type="Resource" id="Resource_jsqga"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_lbqrf"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_gmd2x"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_tqh2h"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("26_jmpaw")
+
+[sub_resource type="Resource" id="Resource_vqvrf"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_3k03m"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_8mges"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_e6cy6"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("20_yixrm")
+
+[sub_resource type="Resource" id="Resource_lpdp5"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_1b1vw"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_ju47m"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_3w2vi"]
+script = ExtResource("6_hw3w4")
+Position = 2
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_xvkki"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_syk0k"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("29_2k41e")
+
+[sub_resource type="Resource" id="Resource_dl6hv"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("30_7jiqi")
+
+[sub_resource type="Resource" id="Resource_il1qk"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_cp6id"]
+script = ExtResource("6_hw3w4")
+Position = 2
+Component = ExtResource("12_opq0j")
+
+[sub_resource type="Resource" id="Resource_v7shj"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_07v0c"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_txgks"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_fjoh7"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("8_0tdy5")
+
+[sub_resource type="Resource" id="Resource_xb8xm"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_uohx1"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_gadkw"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_5v0j6"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_7cuvl"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_lq11d"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_yrfje"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_t2tgh"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("20_yixrm")
+
+[sub_resource type="Resource" id="Resource_4sopx"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_emhpp"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_3xa0q"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[sub_resource type="Resource" id="Resource_jq3nc"]
+script = ExtResource("6_hw3w4")
+Position = 1
+Component = ExtResource("7_7yy3m")
+
+[node name="Level" type="Node3D" unique_id=1007198492 node_paths=PackedStringArray("_startGameButton", "_character")]
+script = ExtResource("1_ykmcl")
+_startGameButton = NodePath("CanvasLayer/Button")
+_character = NodePath("Character")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=600270821]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=439147885]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Start Game"
+
+[node name="Character" parent="." unique_id=1559585746 instance=ExtResource("2_fp0i7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 19)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=695503445]
+environment = SubResource("Environment_xp82p")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=54954686]
+transform = Transform3D(0.70710677, -0.61237246, 0.35355335, 0, 0.49999997, 0.86602545, -0.70710677, -0.61237246, 0.35355335, 5, 5, 5)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=887232419]
+transform = Transform3D(0.70710677, -0.49999997, 0.49999997, 0, 0.70710677, 0.70710677, -0.70710677, -0.49999997, 0.49999997, 19, 11, 19)
+projection = 1
+current = true
+fov = 90.0
+size = 25.0
+
+[node name="LevelGrid" type="Node3D" parent="." unique_id=390734559]
+script = ExtResource("4_xahfh")
+
+[node name="Cell_0_0" type="Node3D" parent="LevelGrid" unique_id=609485460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+script = ExtResource("5_17roy")
+Components = Array[ExtResource("6_hw3w4")]([])
+
+[node name="Cell_2_2" type="Node3D" parent="LevelGrid" unique_id=715394591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 5)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 2)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_kl5cf"), SubResource("Resource_o7xl8")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_2" unique_id=144170276 instance=ExtResource("9_x3kue")]
+
+[node name="PressurePlate" parent="LevelGrid/Cell_2_2" unique_id=1513025765 instance=ExtResource("10_unm46")]
+
+[node name="Cell_1_1" type="Node3D" parent="LevelGrid" unique_id=366550521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 3)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 1)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_ucp2q"), SubResource("Resource_ypbx6"), SubResource("Resource_c4xcx")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_1" unique_id=1944033687 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_1" unique_id=1988403045 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="@Node3D@78" parent="LevelGrid/Cell_1_1" unique_id=1294195468 instance=ExtResource("13_be0i1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Cell_1_2" type="Node3D" parent="LevelGrid" unique_id=1638743836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 2)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_ptvu2"), SubResource("Resource_umm8d"), SubResource("Resource_kvklf")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_2" unique_id=375760868 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_2" unique_id=549595059 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Chest" parent="LevelGrid/Cell_1_2" unique_id=1430808383 instance=ExtResource("15_3qkng")]
+
+[node name="Cell_2_1" type="Node3D" parent="LevelGrid" unique_id=205885916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 3)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 1)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_d8o6x"), SubResource("Resource_um1qj"), SubResource("Resource_8owwl")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_1" unique_id=463249321 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_2_1" unique_id=179214583 instance=ExtResource("13_be0i1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Cell_1_3" type="Node3D" parent="LevelGrid" unique_id=796275553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 7)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 3)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_yhfwn"), SubResource("Resource_lks6s")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_3" unique_id=1508662326 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_3" unique_id=2044112171 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_3_3" type="Node3D" parent="LevelGrid" unique_id=18836950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 7)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 3)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_xsojg")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_3" unique_id=951202980 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_2" type="Node3D" parent="LevelGrid" unique_id=765909276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 5)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 2)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_1j8va"), SubResource("Resource_xk3jq")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_2" unique_id=2063846972 instance=ExtResource("9_x3kue")]
+
+[node name="Crossbow" parent="LevelGrid/Cell_3_2" unique_id=77943082 instance=ExtResource("18_n71ju")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0, 0)
+
+[node name="Cell_3_1" type="Node3D" parent="LevelGrid" unique_id=1642610489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 3)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 1)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_sst8t"), SubResource("Resource_5mmxg")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_1" unique_id=1349430382 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_3_1" unique_id=1797413179 instance=ExtResource("13_be0i1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Cell_4_4" type="Node3D" parent="LevelGrid" unique_id=1479282135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(4, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_2ct4u")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_4_4" unique_id=1807134709 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_4_5" type="Node3D" parent="LevelGrid" unique_id=1462302361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(4, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_5sneq")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_4_5" unique_id=1600594761 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_5_4" type="Node3D" parent="LevelGrid" unique_id=1120106083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(5, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_1elty")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_5_4" unique_id=624449070 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_6_4" type="Node3D" parent="LevelGrid" unique_id=126287855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(6, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_lisms")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_6_4" unique_id=160201121 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_6_5" type="Node3D" parent="LevelGrid" unique_id=844690227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(6, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_wf2tk"), SubResource("Resource_o26ey")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_6_5" unique_id=3004836 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_5_5" type="Node3D" parent="LevelGrid" unique_id=2048511499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(5, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_plkij"), SubResource("Resource_x2xri")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_5_5" unique_id=2015791575 instance=ExtResource("9_x3kue")]
+
+[node name="Launcher" parent="LevelGrid/Cell_5_5" unique_id=21428629 instance=ExtResource("21_8d78j")]
+
+[node name="Cell_5_6" type="Node3D" parent="LevelGrid" unique_id=1917205761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(5, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_dfcpu")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_5_6" unique_id=531938605 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_4_6" type="Node3D" parent="LevelGrid" unique_id=354802506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(4, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_v10tx")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_4_6" unique_id=976701340 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_6_6" type="Node3D" parent="LevelGrid" unique_id=187654295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(6, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_yriq8")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_6_6" unique_id=1775479650 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_4" type="Node3D" parent="LevelGrid" unique_id=1514430903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_u8tv5")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_4" unique_id=1969536867 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_7_6" type="Node3D" parent="LevelGrid" unique_id=86535079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(7, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_8mhfv")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_7_6" unique_id=574455241 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_1_10" type="Node3D" parent="LevelGrid" unique_id=999144603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 21)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 10)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_ubk14"), SubResource("Resource_1avlp")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_10" unique_id=1226929737 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_10" unique_id=2145639836 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_1_9" type="Node3D" parent="LevelGrid" unique_id=433458987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 19)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 9)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_08if5"), SubResource("Resource_kjduh"), SubResource("Resource_2f4m4")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_9" unique_id=20975100 instance=ExtResource("9_x3kue")]
+
+[node name="Entrance" parent="LevelGrid/Cell_1_9" unique_id=1686998209 instance=ExtResource("24_xelai")]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 0, 0, 0)
+
+[node name="Cell_1_8" type="Node3D" parent="LevelGrid" unique_id=1331494762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 17)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 8)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_oxsuv"), SubResource("Resource_5sh7h")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_8" unique_id=1577666606 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_8" unique_id=1997261268 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_1_7" type="Node3D" parent="LevelGrid" unique_id=492574977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 15)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 7)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_7wctr"), SubResource("Resource_8g6c0")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_7" unique_id=753532114 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_7" unique_id=1926913682 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_1_5" type="Node3D" parent="LevelGrid" unique_id=1800835454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_p4vkk"), SubResource("Resource_mx6kj")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_5" unique_id=866683262 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_5" unique_id=531470377 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_1_4" type="Node3D" parent="LevelGrid" unique_id=1322029098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_hlapi"), SubResource("Resource_i45o8")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_4" unique_id=277587807 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_4" unique_id=1613142940 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_1_6" type="Node3D" parent="LevelGrid" unique_id=639178605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(1, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_7hktq"), SubResource("Resource_wfnsu")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_1_6" unique_id=519838349 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_1_6" unique_id=68949917 instance=ExtResource("13_be0i1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 0)
+
+[node name="Cell_2_10" type="Node3D" parent="LevelGrid" unique_id=1092879002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 21)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 10)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_ccp5u")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_10" unique_id=1074824654 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_2_9" type="Node3D" parent="LevelGrid" unique_id=2104564296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 19)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 9)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_dc43s")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_9" unique_id=952904503 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_10" type="Node3D" parent="LevelGrid" unique_id=574812463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 21)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 10)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_ijewm")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_10" unique_id=367660737 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_9" type="Node3D" parent="LevelGrid" unique_id=1544738728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 19)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 9)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_81p5l")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_9" unique_id=129722655 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_8" type="Node3D" parent="LevelGrid" unique_id=1479114779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 17)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 8)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_m6v3a")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_8" unique_id=620400693 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_2_8" type="Node3D" parent="LevelGrid" unique_id=830329814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 17)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 8)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_56y0s")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_8" unique_id=2024430451 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_7" type="Node3D" parent="LevelGrid" unique_id=199408933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 15)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 7)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_0y54n")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_7" unique_id=129334571 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_2_7" type="Node3D" parent="LevelGrid" unique_id=1606362356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 15)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 7)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_s80ry"), SubResource("Resource_368od")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_7" unique_id=718396400 instance=ExtResource("9_x3kue")]
+
+[node name="PressurePlate" parent="LevelGrid/Cell_2_7" unique_id=1435894521 instance=ExtResource("10_unm46")]
+
+[node name="Cell_2_6" type="Node3D" parent="LevelGrid" unique_id=101678659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_jsqga")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_6" unique_id=1000229143 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_2_5" type="Node3D" parent="LevelGrid" unique_id=403490118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_lbqrf")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_5" unique_id=66710984 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_2_4" type="Node3D" parent="LevelGrid" unique_id=255499945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_gmd2x"), SubResource("Resource_tqh2h")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_4" unique_id=139091161 instance=ExtResource("9_x3kue")]
+
+[node name="HarpoonGun" parent="LevelGrid/Cell_2_4" unique_id=2125534755 instance=ExtResource("27_r6t11")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Cell_3_5" type="Node3D" parent="LevelGrid" unique_id=543529997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_vqvrf")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_5" unique_id=1448505468 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_3_6" type="Node3D" parent="LevelGrid" unique_id=790929859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(3, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_3k03m")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_3_6" unique_id=186222417 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_7_5" type="Node3D" parent="LevelGrid" unique_id=950214500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(7, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_8mges"), SubResource("Resource_e6cy6")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_7_5" unique_id=748123795 instance=ExtResource("9_x3kue")]
+
+[node name="Launcher" parent="LevelGrid/Cell_7_5" unique_id=568516242 instance=ExtResource("21_8d78j")]
+
+[node name="Cell_7_4" type="Node3D" parent="LevelGrid" unique_id=715507325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(7, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_lpdp5")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_7_4" unique_id=2079991788 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_8_4" type="Node3D" parent="LevelGrid" unique_id=2134275379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(8, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_1b1vw")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_8_4" unique_id=506145771 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_10_1" type="Node3D" parent="LevelGrid" unique_id=1381871272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 3)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(10, 1)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_ju47m"), SubResource("Resource_3w2vi")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_10_1" unique_id=1537806200 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_10_1" unique_id=1631876448 instance=ExtResource("13_be0i1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Cell_9_1" type="Node3D" parent="LevelGrid" unique_id=1734827733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 3)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(9, 1)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_xvkki"), SubResource("Resource_syk0k"), SubResource("Resource_dl6hv")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_9_1" unique_id=1336275596 instance=ExtResource("9_x3kue")]
+
+[node name="Exit" parent="LevelGrid/Cell_9_1" unique_id=1638986930 instance=ExtResource("31_3c78q")]
+
+[node name="Spikes" parent="LevelGrid/Cell_9_1" unique_id=1057650564 instance=ExtResource("33_46p0s")]
+
+[node name="Cell_8_1" type="Node3D" parent="LevelGrid" unique_id=843701958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 3)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(8, 1)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_il1qk"), SubResource("Resource_cp6id")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_8_1" unique_id=1500259861 instance=ExtResource("9_x3kue")]
+
+[node name="LevelWallL12" parent="LevelGrid/Cell_8_1" unique_id=1104091758 instance=ExtResource("13_be0i1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Cell_8_2" type="Node3D" parent="LevelGrid" unique_id=705581550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 5)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(8, 2)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_v7shj")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_8_2" unique_id=308726661 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_9_3" type="Node3D" parent="LevelGrid" unique_id=1239647937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 7)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(9, 3)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_07v0c")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_9_3" unique_id=280630245 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_8_3" type="Node3D" parent="LevelGrid" unique_id=446838496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 7)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(8, 3)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_txgks"), SubResource("Resource_fjoh7")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_8_3" unique_id=1255072398 instance=ExtResource("9_x3kue")]
+
+[node name="PressurePlate" parent="LevelGrid/Cell_8_3" unique_id=1654964870 instance=ExtResource("10_unm46")]
+
+[node name="Cell_9_2" type="Node3D" parent="LevelGrid" unique_id=1558178772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 5)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(9, 2)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_xb8xm")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_9_2" unique_id=54500571 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_10_2" type="Node3D" parent="LevelGrid" unique_id=547219045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 5)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(10, 2)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_uohx1")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_10_2" unique_id=738705005 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_10_3" type="Node3D" parent="LevelGrid" unique_id=1464020706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 7)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(10, 3)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_gadkw")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_10_3" unique_id=621958589 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_10_4" type="Node3D" parent="LevelGrid" unique_id=1731502854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(10, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_5v0j6")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_10_4" unique_id=373040202 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_9_4" type="Node3D" parent="LevelGrid" unique_id=628512128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 9)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(9, 4)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_7cuvl")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_9_4" unique_id=1253971668 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_8_6" type="Node3D" parent="LevelGrid" unique_id=1194675382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(8, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_lq11d")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_8_6" unique_id=1467449132 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_8_5" type="Node3D" parent="LevelGrid" unique_id=1341060085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(8, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_yrfje"), SubResource("Resource_t2tgh")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_8_5" unique_id=71550389 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_9_6" type="Node3D" parent="LevelGrid" unique_id=1548982530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(9, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_4sopx")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_9_6" unique_id=1711573266 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_10_5" type="Node3D" parent="LevelGrid" unique_id=879348497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 11)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(10, 5)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_emhpp")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_10_5" unique_id=1574100084 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_10_6" type="Node3D" parent="LevelGrid" unique_id=809197261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 13)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(10, 6)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_3xa0q")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_10_6" unique_id=1255599414 instance=ExtResource("9_x3kue")]
+
+[node name="Cell_2_3" type="Node3D" parent="LevelGrid" unique_id=286422723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 7)
+script = ExtResource("5_17roy")
+GridCoordinates = Vector2i(2, 3)
+Components = Array[ExtResource("6_hw3w4")]([SubResource("Resource_jq3nc")])
+
+[node name="LevelFloor12" parent="LevelGrid/Cell_2_3" unique_id=35098 instance=ExtResource("9_x3kue")]

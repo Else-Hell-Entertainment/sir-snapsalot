@@ -62,19 +62,13 @@ namespace EHE.SirSnapsalot.LevelSystem
         /// The GlobalPosition of the <see cref="Entrance"/> object.
         /// If no such object is present in the level, returns <see cref="Vector3.Inf"/>.
         /// </summary>
-        public Vector3 EntrancePosition =>
-            IsInstanceValid(Entrance)
-                ? Entrance.GlobalPosition
-                : Vector3.Inf;
+        public Vector3 EntrancePosition => IsInstanceValid(Entrance) ? Entrance.GlobalPosition : Vector3.Inf;
 
         /// <summary>
         /// The GlobalPosition of the <see cref="Exit"/> object.
         /// If no such object is present in the level, returns <see cref="Vector3.Inf"/>.
         /// </summary>
-        public Vector3 ExitPosition =>
-            IsInstanceValid(Exit)
-                ? Exit.GlobalPosition
-                : Vector3.Inf;
+        public Vector3 ExitPosition => IsInstanceValid(Exit) ? Exit.GlobalPosition : Vector3.Inf;
 
         public override void _Ready()
         {

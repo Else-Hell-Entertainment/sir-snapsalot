@@ -4,10 +4,12 @@
 [ext_resource type="Script" uid="uid://db1j1m168qffn" path="res://Code/EHE/SirSnapsalot/SceneManagement/SceneTransitionCaller.cs" id="2_1kkng"]
 [ext_resource type="Resource" uid="uid://b2gavtkx88a2i" path="res://Data/Resources/SceneCollections/LevelSceneCollection.tres" id="3_o3fsi"]
 
-[node name="LevelSelection" type="Node3D" unique_id=536150455 node_paths=PackedStringArray("_level1Button", "_level2Button")]
+[node name="LevelSelection" type="Node3D" unique_id=536150455 node_paths=PackedStringArray("_level1Button", "_level2Button", "_level3Button", "_level4Button")]
 script = ExtResource("1_0o5wr")
 _level1Button = NodePath("Level1")
 _level2Button = NodePath("Level2")
+_level3Button = NodePath("Level3")
+_level4Button = NodePath("Level4")
 
 [node name="Label" type="Label" parent="." unique_id=984406211]
 offset_left = 123.0
@@ -17,10 +19,10 @@ offset_bottom = 72.0
 text = "Select level"
 
 [node name="Level1" type="Button" parent="." unique_id=1448314715]
-offset_left = 43.0
-offset_top = 94.0
-offset_right = 105.0
-offset_bottom = 125.0
+offset_left = 50.0
+offset_top = 95.0
+offset_right = 112.0
+offset_bottom = 126.0
 text = "Level 1"
 
 [node name="Level2" type="Button" parent="." unique_id=202888112]
@@ -29,6 +31,21 @@ offset_top = 95.0
 offset_right = 212.0
 offset_bottom = 126.0
 text = "Level 2"
+
+[node name="Level3" type="Button" parent="." unique_id=542465330]
+offset_left = 250.0
+offset_top = 95.0
+offset_right = 312.0
+offset_bottom = 126.0
+text = "Level 3"
+
+[node name="Level4" type="Button" parent="." unique_id=75917746]
+offset_left = 350.0
+offset_top = 95.0
+offset_right = 412.0
+offset_bottom = 126.0
+text = "Level 4
+"
 
 [node name="TransitionCallerLevel1" type="Node" parent="." unique_id=1506135063]
 script = ExtResource("2_1kkng")
