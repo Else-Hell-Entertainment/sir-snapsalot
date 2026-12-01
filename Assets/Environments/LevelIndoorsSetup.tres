@@ -1,0 +1,19 @@
+[gd_resource type="Environment" format=3 uid="uid://d1b8gq3f77flu"]
+
+[resource]
+background_mode = 1
+background_color = Color(0.12591091, 0.12591082, 0.12591088, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6540047, 0.6333886, 0.5907985, 1)
+ambient_light_energy = 0.7
+tonemap_mode = 4
+tonemap_exposure = 1.15
+ssao_enabled = true
+ssao_radius = 3.0
+ssao_intensity = 2.5
+ssil_enabled = true
+fog_mode = 1
+fog_density = 1.0
+volumetric_fog_density = 0.0
+adjustment_enabled = true
+adjustment_contrast = 1.15
