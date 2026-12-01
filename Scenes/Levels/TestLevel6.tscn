@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dog681eywdien" path="res://Code/EHE/SirSnapsalot/LevelSystem/Level.cs" id="1_ykmcl"]
 [ext_resource type="PackedScene" uid="uid://b7r6fabvjinfm" path="res://Scenes/Character/Character.tscn" id="2_fp0i7"]
+[ext_resource type="Environment" uid="uid://d1b8gq3f77flu" path="res://Assets/Environments/LevelIndoorsSetup.tres" id="3_iq505"]
 [ext_resource type="Script" uid="uid://b8c7kvq2dm8cl" path="res://Code/EHE/SirSnapsalot/LevelSystem/LevelGrid.cs" id="4_xahfh"]
 [ext_resource type="Script" uid="uid://bxw431artvvt1" path="res://Code/EHE/SirSnapsalot/LevelSystem/GridCell.cs" id="5_17roy"]
 [ext_resource type="Script" uid="uid://c6o2fghlfy0h7" path="res://Code/EHE/SirSnapsalot/LevelSystem/ResourceDefinitions/CellComponentData.cs" id="6_hw3w4"]
@@ -25,8 +26,6 @@
 [ext_resource type="Resource" uid="uid://do8j3fhnw2832" path="res://Data/Resources/LevelComponents/SpikesComponent.tres" id="30_7jiqi"]
 [ext_resource type="PackedScene" uid="uid://bxasd5tcf40l7" path="res://Scenes/LevelObjects/Exit.tscn" id="31_3c78q"]
 [ext_resource type="PackedScene" uid="uid://80gpd74867on" path="res://Scenes/LevelObjects/Traps/Spikes.tscn" id="33_46p0s"]
-
-[sub_resource type="Environment" id="Environment_xp82p"]
 
 [sub_resource type="Resource" id="Resource_kl5cf"]
 script = ExtResource("6_hw3w4")
@@ -484,11 +483,102 @@ text = "Start Game"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 19)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=695503445]
-environment = SubResource("Environment_xp82p")
+environment = ExtResource("3_iq505")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=54954686]
-transform = Transform3D(0.70710677, -0.61237246, 0.35355335, 0, 0.49999997, 0.86602545, -0.70710677, -0.61237246, 0.35355335, 5, 5, 5)
+[node name="Lights" type="Node3D" parent="." unique_id=1428642928]
+
+[node name="AreaLight3D" type="AreaLight3D" parent="Lights" unique_id=1676508969]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 11.725388, 3.752151, 10.804254)
+light_energy = 5.0
+light_specular = 2.5
 shadow_enabled = true
+shadow_opacity = 0.7
+area_size = Vector2(16.1465, 3.2799225)
+
+[node name="AreaLight3D2" type="AreaLight3D" parent="Lights" unique_id=1991447883]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 5.2803817, 3.752151, 11.779282)
+light_energy = 2.5
+light_specular = 2.5
+shadow_enabled = true
+shadow_opacity = 0.7
+area_size = Vector2(2.7763033, 16.211565)
+
+[node name="AreaLight3D3" type="AreaLight3D" parent="Lights" unique_id=323199359]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 18.7311, 3.752151, 5.399036)
+light_energy = 2.5
+light_specular = 2.5
+shadow_enabled = true
+shadow_opacity = 0.7
+area_size = Vector2(3.0746346, 3.840341)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights" unique_id=1679119951]
+transform = Transform3D(0.9659259, 0.25881907, 0, -0.25881907, 0.9659258, 0, 0, 0, 1, 2.6859715, 2, 16.842009)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Lights" unique_id=63811498]
+transform = Transform3D(0.9659259, 0.25881907, 0, -0.25881907, 0.9659258, 0, 0, 0, 1, 2.6859715, 2, 10.629323)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Lights" unique_id=1105866518]
+transform = Transform3D(-0.9659259, -0.25881907, 8.742278e-08, -0.25881907, 0.9659258, 0, -8.444392e-08, -2.2626683e-08, -1, 21.144058, 2, 10.629323)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="Lights" unique_id=2111630576]
+transform = Transform3D(1.2666587e-07, 3.394002e-08, 1, -0.25881907, 0.9659258, 1.5299744e-15, -0.9659259, -0.25881907, 1.3113414e-07, 5.1546535, 2, 21.954283)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="Lights" unique_id=1110548105]
+transform = Transform3D(-2.1110978e-07, -5.6566698e-08, -1, -0.25881907, 0.9659258, -3.7170897e-16, 0.9659259, 0.25881907, -2.1855692e-07, 5.1546535, 2, 2.8164444)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="Lights" unique_id=141667199]
+transform = Transform3D(-2.1110978e-07, -5.6566698e-08, -1, -0.25881907, 0.9659258, -3.7170897e-16, 0.9659259, 0.25881907, -2.1855692e-07, 16.812744, 2, 2.6274285)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D8" type="OmniLight3D" parent="Lights" unique_id=1320977027]
+transform = Transform3D(-2.1110978e-07, -5.6566698e-08, -1, -0.25881907, 0.9659258, -3.7170897e-16, 0.9659259, 0.25881907, -2.1855692e-07, 12.196332, 2, 8.815891)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D9" type="OmniLight3D" parent="Lights" unique_id=398387946]
+transform = Transform3D(2.955537e-07, 7.9193384e-08, 1, -0.25881907, 0.9659258, -8.0994984e-15, -0.9659259, -0.25881907, 3.0597968e-07, 12.196332, 2, 13.224665)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="Lights" unique_id=145845150]
+transform = Transform3D(-2.1110978e-07, -5.6566698e-08, -1, -0.25881907, 0.9659258, -3.7170897e-16, 0.9659259, 0.25881907, -2.1855692e-07, 21.116283, 2, 2.5947428)
+light_color = Color(0.90462947, 0.52090055, 0.18282545, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 4.0514092
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Lights" unique_id=2106147648]
+transform = Transform3D(1, 0, 0, 0, 0.74650764, 0.6653769, 0, -0.6653769, 0.74650764, 19.00472, 2.4167147, 4.2313495)
+light_color = Color(0.8851331, 0.8411476, 0.6062196, 1)
+light_energy = 2.1
+spot_range = 3.482209
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=887232419]
 transform = Transform3D(0.70710677, -0.49999997, 0.49999997, 0, 0.70710677, 0.70710677, -0.70710677, -0.49999997, 0.49999997, 19, 11, 19)

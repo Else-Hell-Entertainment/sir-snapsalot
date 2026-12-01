@@ -3,8 +3,6 @@
 [ext_resource type="Script" uid="uid://dog681eywdien" path="res://Code/EHE/SirSnapsalot/LevelSystem/Level.cs" id="1_uqbwj"]
 [ext_resource type="PackedScene" uid="uid://b7r6fabvjinfm" path="res://Scenes/Character/Character.tscn" id="5_agxf6"]
 
-[sub_resource type="Environment" id="Environment_xp82p"]
-
 [node name="BaseLevel" type="Node3D" unique_id=1007198492 node_paths=PackedStringArray("_startGameButton", "_character")]
 script = ExtResource("1_uqbwj")
 _startGameButton = NodePath("CanvasLayer/Button")
@@ -21,7 +19,6 @@ text = "Start Game"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 3)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=695503445]
-environment = SubResource("Environment_xp82p")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=54954686]
 transform = Transform3D(0.70710677, -0.61237246, 0.35355335, 0, 0.49999997, 0.86602545, -0.70710677, -0.61237246, 0.35355335, 5, 5, 5)
