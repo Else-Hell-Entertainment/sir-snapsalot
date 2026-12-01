@@ -5,6 +5,7 @@ using EHE.Common.Godot.Logging;
 using EHE.SirSnapsalot.LevelObjects;
 using EHE.SirSnapsalot.LevelSystem;
 using Godot;
+using GDCollections = Godot.Collections;
 
 namespace EHE.SirSnapsalot.LevelEditor
 {
@@ -289,6 +290,83 @@ namespace EHE.SirSnapsalot.LevelEditor
         }
 
         /// <summary>
+        /// Saves the given <paramref name="level"/> as a <c>.json</c> file.
+        /// </summary>
+        ///
+        /// <param name="level">The level node to save.</param>
+        /// <param name="path">The full path of the saved file.</param>
+        ///
+        /// <returns>
+        /// <c>true</c> if the level was saved successfully,
+        /// <c>false</c> otherwise.
+        /// </returns>
+        private bool SaveLevelAsJson(Level level, string path)
+        {
+            GDCollections.Dictionary<string, Variant> levelData = new();
+
+            if (IsInstanceValid(level.Grid))
+            {
+                GDCollections.Array<Variant> cells = new();
+                foreach (var cell in level.Grid.GetChildren<GridCell>())
+                {
+                    GDCollections.Array<Variant> cellComponents = new();
+                    foreach (var levelObject in cell.GetChildren<LevelObject>())
+                    {
+                        string scenePath = levelObject.SceneFilePath;
+                        string sceneUid = ResourceUid.PathToUid(scenePath);
+                        int rotationDegreesY = Mathf.RoundToInt(levelObject.RotationDegrees.Y);
+
+                        GDCollections.Dictionary<string, Variant> componentData = new()
+                        {
+                            ["scenePath"] = scenePath,
+                            ["sceneUid"] = sceneUid,
+                            ["rotationDegreesY"] = rotationDegreesY,
+                        };
+
+                        cellComponents.Add(componentData);
+                    }
+
+                    GDCollections.Dictionary<string, Variant> cellData = new()
+                    {
+                        ["gridX"] = cell.GridCoordinates.X,
+                        ["gridY"] = cell.GridCoordinates.Y,
+                        ["cellComponents"] = cellComponents,
+                    };
+
+                    cells.Add(cellData);
+                }
+
+                levelData["cells"] = cells;
+            }
+            else
+            {
+                this.LogWarning("There was no grid in the level! Is this a bug?");
+            }
+
+            if (levelData.Count == 0)
+            {
+                // Didn't find anything to save.
+                return false;
+            }
+
+            string jsonString = Json.Stringify(levelData);
+
+            FileAccess file = FileAccess.Open(path, FileAccess.ModeFlags.Write);
+
+            if (file == null)
+            {
+                return false;
+            }
+
+            bool wasWriteSuccessful = file.StoreString(jsonString);
+
+            file.Close();
+            file.Dispose();
+
+            return wasWriteSuccessful;
+        }
+
+        /// <summary>
         /// Loads a level from a scene file and adds it to the scene tree.
         /// </summary>
         ///
@@ -360,6 +438,74 @@ namespace EHE.SirSnapsalot.LevelEditor
             AddChild(_level);
             _level.Name = $"{sanitizedLevelName}";
             return true;
+        }
+
+        // TODO: Make this return the new level.
+        private void LoadFromJson(string filePath)
+        {
+            var baseLevelScene = ResourceLoader.Load<PackedScene>("res://Scenes/Levels/LevelEditor/BaseLevel.tscn");
+
+            if (IsInstanceValid(_level))
+            {
+                _level.Name = "removed_level";
+                _level.QueueFree();
+                _level = null;
+            }
+
+            _level = baseLevelScene.Instantiate<Level>();
+            AddChild(_level);
+
+            using var file = FileAccess.Open(filePath, FileAccess.ModeFlags.Read);
+            string jsonString = file.GetAsText();
+
+            // csharpier-ignore
+            var levelData = (GDCollections.Dictionary<string, Variant>)Json.ParseString(jsonString);
+
+            // csharpier-ignore
+            var cells = (GDCollections.Array<GDCollections.Dictionary<string, Variant>>)levelData["cells"];
+            foreach (var cellData in cells)
+            {
+                int gridX = (int)cellData["gridX"];
+                int gridY = (int)cellData["gridY"];
+                Vector2I gridPosition = new Vector2I(gridX, gridY);
+
+                _level.Grid.CreateGridCell(gridPosition);
+                GridCell cellInstance = _level.Grid.GetGridCell(gridPosition);
+
+                // csharpier-ignore
+                var cellComponents = (GDCollections.Array<GDCollections.Dictionary<string, Variant>>)cellData["cellComponents"];
+                foreach (var cellComponent in cellComponents)
+                {
+                    string scenePath = (string)cellComponent["scenePath"];
+                    string sceneUid = (string)cellComponent["sceneUid"];
+                    int rotationDegreesY = (int)cellComponent["rotationDegreesY"];
+
+                    string resourceIdentifier = sceneUid;
+                    PackedScene objectScene;
+
+                    try
+                    {
+                        objectScene = ResourceLoader.Load<PackedScene>(resourceIdentifier);
+                    }
+                    catch (InvalidCastException e)
+                    {
+                        this.LogError($"No valid scene at '{resourceIdentifier}': {e}");
+                        continue;
+                    }
+
+                    LevelObject objectInstance = objectScene.InstantiateOrNull<LevelObject>();
+
+                    if (objectInstance == null)
+                    {
+                        this.LogError($"Failed to instantiate level object from '{resourceIdentifier}'");
+                    }
+
+                    cellInstance.AddComponentInstance(
+                        objectInstance,
+                        new Vector3(0, Mathf.DegToRad(rotationDegreesY), 0)
+                    );
+                }
+            }
         }
 
         #endregion

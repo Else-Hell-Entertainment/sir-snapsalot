@@ -211,6 +211,22 @@ namespace EHE.SirSnapsalot.LevelSystem
             }
         }
 
+        public bool AddComponentInstance(LevelObject componentInstance, Vector3 rotation)
+        {
+            if (!_componentInstances.Add(componentInstance))
+            {
+                this.LogWarning(
+                    $"Trying to add {componentInstance.GetName()} to cell {GridCoordinates} again, returning."
+                );
+                return false;
+            }
+
+            AddChild(componentInstance);
+            componentInstance.Place();
+            componentInstance.Rotation = rotation;
+            return true;
+        }
+
         /// <summary>
         /// Removes the given component instance node from this cell if
         /// possible. Note: This will only remove the node from the scene tree,
