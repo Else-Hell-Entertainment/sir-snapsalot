@@ -105,6 +105,16 @@ LevelEditorRemoveObject={
 ]
 }
 
+[layer_names]
+
+3d_physics/layer_1="Default"
+3d_physics/layer_2="Player"
+3d_physics/layer_3="Trap"
+3d_physics/layer_4="TrapActivator"
+3d_physics/layer_5="Prop"
+3d_physics/layer_6="Wall"
+3d_physics/layer_7="Floor"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
