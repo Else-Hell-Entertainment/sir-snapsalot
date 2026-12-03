@@ -4,8 +4,10 @@
 
 using System.Collections.Generic;
 using EHE.Common.Godot;
+using EHE.Common.Godot.Extensions;
 using EHE.Common.Godot.Logging;
 using EHE.SirSnapsalot.Config;
+using EHE.SirSnapsalot.LevelObjects;
 using Godot;
 
 namespace EHE.SirSnapsalot.LevelSystem
@@ -48,6 +50,15 @@ namespace EHE.SirSnapsalot.LevelSystem
             string yStr = y.ToString().PadLeft(3, '0');
             string gridIdStr = xStr + yStr;
             GridId = int.Parse(gridIdStr);
+
+            // TODO: Replace temp solution with a proper implementation!
+            // When the level is loaded from a saved file, this ensures that
+            // all the level objects are once again removable from the scene.
+            foreach (var levelObject in this.GetChildren<LevelObject>())
+            {
+                levelObject.Place();
+                _componentInstances.Add(levelObject);
+            }
         }
 
         public void AddComponent(CellComponent.Position position, CellComponent component)
