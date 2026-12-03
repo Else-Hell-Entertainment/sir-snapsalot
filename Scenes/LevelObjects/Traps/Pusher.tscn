@@ -7,6 +7,7 @@
 size = Vector3(2, 2, 2)
 
 [node name="Pusher" type="StaticBody3D" unique_id=1639384190 node_paths=PackedStringArray("_collisionShape")]
+collision_layer = 4
 script = ExtResource("1_1bg1t")
 _collisionShape = NodePath("CollisionShape3D")
 

@@ -6,6 +6,7 @@
 size = Vector3(1.1, 1, 0.75)
 
 [node name="HarpoonGun" unique_id=2125534755 node_paths=PackedStringArray("_collisionShape") instance=ExtResource("1_jxd4q")]
+collision_layer = 4
 _collisionShape = NodePath("CollisionShape3D")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="0" unique_id=470020397]
@@ -14,5 +15,5 @@ shape = SubResource("BoxShape3D_0o8w0")
 disabled = true
 debug_color = Color(0, 0.6, 0.69803923, 1)
 
-[node name="Harpoon" parent="." index="1" unique_id=1240358767]
+[node name="Harpoon" parent="." index="1" unique_id=1676234658]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0010910034)

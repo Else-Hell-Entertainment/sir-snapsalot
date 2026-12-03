@@ -6,6 +6,7 @@
 size = Vector3(1.61, 0.1, 1.61)
 
 [node name="Launcher" unique_id=21428629 node_paths=PackedStringArray("_collisionShape") instance=ExtResource("1_par78")]
+collision_layer = 4
 _collisionShape = NodePath("CollisionShape3D")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="0" unique_id=1747737569]

@@ -6,6 +6,7 @@
 size = Vector3(0.7, 0.8, 1.163)
 
 [node name="Chest" unique_id=1430808383 node_paths=PackedStringArray("_collisionShape") instance=ExtResource("1_nx28a")]
+collision_layer = 4
 _collisionShape = NodePath("CollisionShape3D")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="0" unique_id=1257963768]
@@ -14,5 +15,5 @@ shape = SubResource("BoxShape3D_t0asc")
 disabled = true
 debug_color = Color(0, 0.6, 0.69803923, 1)
 
-[node name="ChestLid" parent="Chest/ChestBase" parent_id_path=PackedInt32Array(1365046874) index="1" unique_id=1087542457]
+[node name="ChestLid" parent="Chest/ChestBase" parent_id_path=PackedInt32Array(2079129614) index="1" unique_id=2073259973]
 transform = Transform3D(0.98480767, 0.17364816, 2.3331166e-08, -0.17364816, 0.98480767, -2.0412152e-09, -2.3331163e-08, -2.04121e-09, 1, -0.33871946, 0.2999999, 0)
