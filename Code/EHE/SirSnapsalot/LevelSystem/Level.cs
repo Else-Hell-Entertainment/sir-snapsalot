@@ -159,6 +159,7 @@ namespace EHE.SirSnapsalot.LevelSystem
             RayCast3D ray = new RayCast3D();
             ray.CollideWithBodies = true;
             ray.CollideWithAreas = false;
+            ray.CollisionMask = uint.MaxValue; // TODO: Make this configurable from the editor!
             AddChild(ray);
 
             switch (camera.Projection)
