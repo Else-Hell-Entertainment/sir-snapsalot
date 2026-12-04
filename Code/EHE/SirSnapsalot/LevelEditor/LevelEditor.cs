@@ -276,9 +276,25 @@ namespace EHE.SirSnapsalot.LevelEditor
                 return false;
             }
 
+            return SaveLevelAsTres(_level, BuildLevelFilePath(levelName, extension, directory));
+        }
+
+        /// <summary>
+        /// Saves the given <paramref name="level"/> as a <c>.tres</c> file.
+        /// </summary>
+        ///
+        /// <param name="level">The level node to save.</param>
+        /// <param name="path">The full path of the saved file.</param>
+        ///
+        /// <returns>
+        /// <c>true</c> if the level was saved successfully,
+        /// <c>false</c> otherwise.
+        /// </returns>
+        private bool SaveLevelAsTres(Level level, string path)
+        {
             PackedScene levelScene = new PackedScene();
-            levelScene.Pack(_level);
-            Error saveError = ResourceSaver.Save(levelScene, BuildLevelFilePath(levelName, extension, directory));
+            levelScene.Pack(level);
+            Error saveError = ResourceSaver.Save(levelScene, path);
 
             if (saveError != Error.Ok)
             {
