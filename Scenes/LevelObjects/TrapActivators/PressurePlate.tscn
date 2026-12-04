@@ -10,6 +10,7 @@ size = Vector3(1.3, 0.15, 1.3)
 size = Vector3(2, 2, 2)
 
 [node name="PressurePlate" type="StaticBody3D" unique_id=1513025765 node_paths=PackedStringArray("Model", "TriggerArea", "_collisionShape")]
+collision_layer = 8
 script = ExtResource("1_wpfvh")
 Model = NodePath("Model")
 TriggerArea = NodePath("TriggerArea")
@@ -23,6 +24,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
 shape = SubResource("BoxShape3D_t0asc")
 
 [node name="TriggerArea" type="Area3D" parent="." unique_id=372873072]
+collision_layer = 0
+collision_mask = 2
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TriggerArea" unique_id=1563286361]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
